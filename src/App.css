@@ -1,6 +1,30 @@
 .App {
   text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
+
+
+.profile {
+  margin-top: 20px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  display: inline-block;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.profile img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
 
 .App-logo {
   height: 40vmin;
@@ -35,4 +59,21 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #007bff; /* Blue color */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 20px auto 0;
+  display: block; /* Makes it center horizontally */
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
 }
